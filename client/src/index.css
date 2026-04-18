@@ -1,0 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=Newsreader:wght@500;700&family=Source+Sans+3:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color: #14313b;
+  background: radial-gradient(circle at 0% 0%, #eef6f8 0%, #f8fbfc 45%, #f4f8fa 100%);
+  font-family: 'Source Sans 3', sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.serif-heading {
+  font-family: 'Newsreader', serif;
+}
